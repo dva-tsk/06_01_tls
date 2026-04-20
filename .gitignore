@@ -1,0 +1,17 @@
+# Binary release
+*.bin
+
+# Object files
+*.o
+
+# Vim swap files
+.*.swp
+
+# Static files
+/static/*
+!/static/.gitkeep
+
+# Keys
+*.crt
+*.key
+*.pub
