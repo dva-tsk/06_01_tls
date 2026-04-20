@@ -10,8 +10,3 @@
 # Static files
 /static/*
 !/static/.gitkeep
-
-# Keys
-*.crt
-*.key
-*.pub
